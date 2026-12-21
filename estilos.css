@@ -154,3 +154,129 @@ img {
   font-size: 16px;
   line-height: 1;
 }
+.encabezado .cabecera-principal {
+  min-height: 92px;
+  padding: 6px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  background: linear-gradient(180deg, #b8bcb9 0%, #e4e7e5 20%, #f2f4f2 75%, #dce0de 100%);
+  border-bottom: 1px solid #d0d5d2;
+  position: relative;
+  z-index: 100;
+}
+
+.menu-toggle,
+.menu-hamburguesa {
+  display: none;
+}
+
+.encabezado .marca-logo {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.encabezado .marca-logo img {
+  height: 76px;
+  width: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.encabezado .barra-navegacion {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.encabezado .menu-principal {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: nowrap;
+}
+
+.encabezado .menu-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.encabezado .menu-item > a {
+  padding: 6px 2px;
+  font: 500 14px/1.35 "Open Sans", sans-serif;
+  color: #1f2937;
+  text-align: left;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.encabezado .menu-item:hover > a {
+  color: var(--verde);
+}
+
+.encabezado .lupa-nav {
+  color: #000000;
+  padding: 6px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 200;
+  width: min(790px, 90vw);
+  padding: 27px 30px;
+  background: #fff;
+  box-shadow: 0 15px 30px #102c1f22;
+  border-top: 3px solid #087b43;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(9px);
+  transition: 0.2s;
+}
+
+.menu-item:hover .mega-menu,
+.menu-item:focus-within .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.mega-menu h3 {
+  font: 700 12px Montserrat, sans-serif;
+  color: var(--verde);
+  margin: 0 0 13px;
+}
+
+.mega-menu a {
+  display: block;
+  padding: 7px 0;
+  color: #58655e;
+  font-size: 11px;
+  border-bottom: 1px solid #eef1ee;
+}
+
+.mega-menu a:hover {
+  color: var(--verde);
+  padding-left: 4px;
+}
+
+.menu-final {
+  left: auto;
+  right: 0;
+  width: 280px;
+  grid-template-columns: 1fr;
+}
