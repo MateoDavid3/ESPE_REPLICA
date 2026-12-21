@@ -401,6 +401,64 @@
           >¿Qué quieres estudiar?</a
         >
       </div>
-      
+      <form
+        id="buscador-carreras"
+        class="buscador-carreras"
+        method="get"
+        action="https://www.espe.edu.ec/hub-carreras/"
+      >
+        <select name="ucarr_tipo" id="nivel" aria-label="Nivel">
+          <option value="">Nivel</option>
+          <option value="grado">Grado</option>
+        </select>
+
+        <select name="ucarr_tipo_programa" id="tipo" aria-label="Tipo">
+          <option value="">Tipo</option>
+          <option value="ingenieria">Ingeniería</option>
+          <option value="licenciatura">Licenciatura</option>
+          <option value="medico-a">Médico/a</option>
+          <option value="tecnologia">Tecnología</option>
+        </select>
+
+        <select name="ucarr_modalidad" id="modalidad" aria-label="Modalidad">
+          <option value="">Modalidad</option>
+          <option value="dual">Dual</option>
+          <option value="en-linea">En Línea</option>
+          <option value="presencial">Presencial</option>
+        </select>
+
+        <select name="ucarr_sede" id="campus" aria-label="Campus">
+          <option value="">Campus</option>
+          <option value="campus-latacunga">Campus Latacunga</option>
+          <option value="campus-matriz-sangolqui">
+            Campus Matriz Sangolquí
+          </option>
+          <option value="campus-santo-domingo">Campus Santo Domingo</option>
+          <option value="iasa-i">IASA I</option>
+          <option value="esma">Unidad Académica Especial ESMA</option>
+          <option value="esmena">Unidad Académica Especial ESMENA</option>
+          <option value="esmil">Unidad Académica Especial ESMIL</option>
+          <option value="essuna">Unidad Académica Especial ESSUNA</option>
+          <option value="etfa">Unidad Académica Especial ETFA</option>
+        </select>
+
+        <button type="submit" class="buscar-btn">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          Buscar
+        </button>
+      </form>
   </body>
 </html>
