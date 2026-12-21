@@ -503,3 +503,39 @@ img {
 .buscador-carreras select:hover {
   border-color: #aeb8b1;
 }
+
+.buscador-carreras select:focus {
+  border-color: #087b43;
+  box-shadow: 0 0 0 3px rgba(8, 123, 67, 0.12);
+}
+
+.buscador-carreras .buscar-btn {
+  flex: 0 0 155px;
+  min-height: 54px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 8px;
+  background: #087b43;
+  color: #fff;
+  font: 600 15px "Open Sans", Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.buscador-carreras .buscar-btn:hover {
+  background: #065f35;
+}
+
+.buscador-carreras .buscar-btn:active {
+  transform: scale(0.98);
+}
+
+.buscador-carreras .buscar-btn svg {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+}
