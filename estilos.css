@@ -1138,3 +1138,107 @@ img {
   color: #d1d5db;
 }
 
+.pie-pagina {
+  position: relative;
+  background-color: #096939;
+  background-image: linear-gradient(rgba(3, 61, 31, 0.88), rgba(4, 72, 37, 0.92)),
+    url("img/ESPE.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: #e9f2ed;
+  padding-top: 60px;
+}
+
+.pie-grid {
+  display: grid;
+  grid-template-columns: 1.25fr repeat(4, 1fr);
+  gap: 36px;
+  padding-bottom: 52px;
+  align-items: start;
+}
+
+.logo-pie {
+  display: inline-flex;
+  align-items: center;
+  color: #fff;
+}
+
+.logo-pie img {
+  width: auto;
+  max-width: 170px;
+  max-height: 150px;
+  object-fit: contain;
+}
+
+.pie-grid h3 {
+  font: 700 13px/1.25 Montserrat, sans-serif;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  margin: 4px 0 16px;
+  text-transform: uppercase;
+}
+
+.pie-grid > div > a:not(.logotipo) {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e2eee7;
+  margin: 7px 0;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.pie-grid > div > a:not(.logotipo):hover {
+  color: #ffffff;
+  text-decoration: underline;
+  padding-left: 3px;
+}
+
+.pie-inferior {
+  border-top: 1px solid rgba(255, 255, 255, 0.65);
+  padding: 20px 0 24px;
+  font-size: 12px;
+  color: #e5efe9;
+}
+
+.pie-inferior-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.pie-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pie-legal a {
+  color: #d6e7dd;
+  font-size: 12px;
+}
+
+.pie-legal a:hover {
+  text-decoration: underline;
+}
+
+.pie-redes {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pie-redes a {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.pie-redes a:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+
