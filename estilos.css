@@ -430,3 +430,28 @@ img {
   background: #087b43;
   color: #fff;
 }
+
+.hero-cinta-inferior {
+  border-top: 6px solid #27a765;
+  padding: 16px 15px 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.hero-titulo-institucional {
+  margin: 0 0 12px;
+  color: #087b43;
+  font: 700 clamp(25px, 3vw, 43px)/1.2 Montserrat, sans-serif;
+}
+
+.hero-titulo-institucional span {
+  color: #111;
+}
+
+.hero-subpregunta {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #087b43;
+  font-size: 14px;
+  font-weight: 700;
+}
