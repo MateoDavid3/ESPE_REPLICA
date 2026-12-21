@@ -455,3 +455,51 @@ img {
   font-size: 14px;
   font-weight: 700;
 }
+
+.linea-separadora-buscador {
+  width: min(88%, 1200px);
+  height: 2px;
+  margin: 0 auto 48px;
+  border: none;
+  background-color: #0a7e43;
+  border-radius: 2px;
+}
+
+.buscador-carreras {
+  width: min(100% - 40px, 1140px);
+  margin: 30px auto 52px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Open Sans", Arial, sans-serif;
+}
+
+.buscador-carreras select {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 44px;
+  padding: 0 38px 0 13px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border: 1px solid #dedede;
+  border-radius: 9px;
+  outline: none;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='%23555555'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 17px;
+  color: #4b5563;
+  font: 400 14px "Open Sans", Arial, sans-serif;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buscador-carreras select:hover {
+  border-color: #aeb8b1;
+}
