@@ -321,3 +321,57 @@ img {
   object-fit: cover;
   object-position: center;
 }
+
+.carrusel-tarjeta {
+  position: absolute;
+  left: 2.7%;
+  bottom: 28px;
+  width: min(420px, 40%);
+  padding: 19px 20px;
+  border-radius: 15px;
+  background: rgba(245, 246, 243, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.carrusel-etiqueta {
+  margin: 0 0 2px;
+  color: #111;
+  font: 800 19px Montserrat, sans-serif;
+}
+
+.carrusel-tarjeta h1,
+.carrusel-tarjeta h2 {
+  margin: 0 0 20px;
+  color: #087b43;
+  font: 800 clamp(23px, 2.5vw, 32px)/1.1 Montserrat, sans-serif;
+}
+
+.carrusel-botones {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-sede-primario {
+  padding: 11px 15px;
+  border-radius: 22px;
+  background: #24a765;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.btn-sede-secundario {
+  padding: 10px 14px;
+  border: 1px solid #087b43;
+  border-radius: 22px;
+  background: transparent;
+  color: #087b43;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
