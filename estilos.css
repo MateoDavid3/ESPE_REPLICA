@@ -280,3 +280,44 @@ img {
   width: 280px;
   grid-template-columns: 1fr;
 }
+
+.hero-carrusel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+}
+
+.carrusel-radio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.carrusel-pista {
+  display: flex;
+  width: 300%;
+  transition: transform 0.65s ease-in-out;
+}
+
+.carrusel-slide {
+  position: relative;
+  flex: 0 0 33.333333%;
+  width: 33.333333%;
+  height: clamp(380px, 27vw, 500px);
+  min-height: 380px;
+  padding: 0;
+  overflow: hidden;
+  background: #d8ded8;
+}
+
+.carrusel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
