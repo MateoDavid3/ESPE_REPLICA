@@ -68,3 +68,89 @@ img {
   justify-content: space-between;
   gap: 20px;
 }
+.encabezado .franja-denuncias {
+  line-height: 1.15;
+  text-align: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.encabezado .franja-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: nowrap;
+}
+
+.encabezado .franja-nav a {
+  line-height: 1.15;
+  text-align: center;
+  white-space: nowrap;
+  opacity: 0.96;
+}
+
+.encabezado .franja-nav a:hover,
+.encabezado .franja-denuncias:hover {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.encabezado .franja-acciones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.encabezado .boton-postula {
+  background: #ffffff;
+  color: #016f37;
+  border-radius: 7px;
+  padding: 6px 14px;
+  font: 700 11px/1.1 "Montserrat", sans-serif;
+  text-transform: none;
+  text-align: center;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+}
+
+.encabezado .divisor-top {
+  width: 1.5px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.85);
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+.encabezado .redes-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.encabezado .redes-top a {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #016f37;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.encabezado .ods-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.encabezado .banderas-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 1;
+}
